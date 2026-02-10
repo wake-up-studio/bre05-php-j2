@@ -1,0 +1,19 @@
+<main>
+    <h2>
+        <?= $pageTitle; ?>
+    </h2>
+    <form method="post" action="controllers/user-form.php">
+        <label for="email">Email</label>
+        <input type="text" name="email"/>
+        <br>
+        <label for="password">Password</label>
+        <input type="password" name="password"/>
+        <br>
+        <label for="confirm-password">Confirm password</label>
+        <input type="password" name="confirm-password"/>
+        <br>
+        <input type="checkbox" name="newsletter"/>Do you want to receive our newsletter ?</input>
+        <br>
+        <button>Sign In</button>
+    </form>
+</main>
